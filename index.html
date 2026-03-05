@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajay Da's | Authentic Kolkata Tapri</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Rozha+One&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased selection:bg-rust selection:text-white relative">
+
+    <div class="tarpaulin-roof"></div>
+
+    <header id="desktopNav" class="fixed top-[40px] w-full z-40 py-3 hidden md:block transition-all">
+        <div class="max-w-7xl mx-auto px-8 flex justify-between items-center bg-wall/90 backdrop-blur-sm border-y-4 border-dark py-2">
+            <a href="#home" class="text-3xl font-sign text-rust tracking-tight flex items-center gap-2">
+                AJAY DA'S
+            </a>
+            <nav class="flex gap-8 items-center font-mono font-bold text-sm">
+                <a href="#home" class="text-dark hover:text-rust transition-colors uppercase">Home</a>
+                <a href="#story" class="text-dark hover:text-rust transition-colors uppercase">Kotha</a>
+                <a href="#menu" class="text-dark hover:text-rust transition-colors uppercase">Menu Board</a>
+                <a href="https://maps.app.goo.gl/Z8oiidbMDcaz5Dr59" target="_blank" rel="noopener noreferrer" class="px-4 py-2 bg-rust text-white border-2 border-dark shadow-[3px_3px_0px_#212121] hover:translate-y-[2px] hover:translate-x-[2px] hover:shadow-[1px_1px_0px_#212121] transition-all">VISIT DOKAN</a>
+            </nav>
+        </div>
+    </header>
+
+    <nav class="fixed bottom-0 w-full z-50 bg-wall border-t-4 border-dark md:hidden pb-safe">
+        <div class="flex justify-around items-center py-2 px-2 font-mono text-xs font-bold">
+            <a href="#home" class="flex flex-col items-center gap-1 text-dark">
+                <i data-lucide="home" class="w-5 h-5"></i><span>HOME</span>
+            </a>
+            <a href="#story" class="flex flex-col items-center gap-1 text-dark">
+                <i data-lucide="newspaper" class="w-5 h-5"></i><span>STORY</span>
+            </a>
+            <a href="#menu" class="flex flex-col items-center gap-1 text-dark -mt-6">
+                <div class="tapri-nav-btn bg-taxi p-3 rounded-full">
+                    <i data-lucide="coffee" class="w-6 h-6 text-dark"></i>
+                </div>
+                <span>MENU</span>
+            </a>
+            <a href="https://maps.app.goo.gl/Z8oiidbMDcaz5Dr59" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center gap-1 text-dark">
+                <i data-lucide="map-pin" class="w-5 h-5"></i><span>VISIT</span>
+            </a>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="relative min-h-[100svh] flex flex-col justify-center pt-32 md:pt-40 overflow-hidden border-b-8 border-dark">
+            <div class="hanging-bulb"></div>
+            
+            <div class="max-w-7xl mx-auto px-4 md:px-8 w-full grid grid-cols-1 md:grid-cols-12 gap-8 items-center relative z-10 mt-12 md:mt-0">
+                
+                <div class="md:col-span-7 flex flex-col justify-center reveal-up pb-10">
+                    <div class="inline-block bg-dark text-taxi font-mono px-3 py-1 mb-6 w-max transform -rotate-2 border-2 border-dashed border-taxi">
+                        ESTD. 1998 • NORTH KOLKATA
+                    </div>
+                    
+                    <h1 class="hand-painted-text text-6xl md:text-8xl lg:text-[7rem] leading-[0.9] mb-4 transform -rotate-1">
+                        AJAY DA'S <br>
+                        <span class="text-dark text-shadow-none">TEA STALL</span>
+                    </h1>
+                    
+                    <h2 class="font-hand text-3xl md:text-4xl text-tripol font-bold mb-8 transform rotate-2">
+                        "আসুন, বসুন, চা খান।" (Come, sit, have tea.)
+                    </h2>
+                    
+                    <p class="font-mono text-dark font-bold max-w-md border-l-4 border-rust pl-4 mb-8 bg-white/50 p-2">
+                        Real milk. Hand-pounded spices. Unfiltered Adda. <br>
+                        Served steaming hot in a matir bhaanr.
+                    </p>
+                    
+                    <div class="flex flex-wrap gap-4 items-center">
+                        <a href="#menu" class="tapri-nav-btn bg-rust text-white font-sign text-xl px-8 py-3 flex items-center gap-2">
+                            DEKHUN MENU <i data-lucide="arrow-down" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="md:col-span-5 relative h-full min-h-[400px] reveal-up delay-200 mt-10 md:mt-0 mb-10">
+                    <div class="absolute right-0 top-10 w-4/5 border-[10px] border-white shadow-[5px_5px_0px_#212121] transform rotate-3 z-10 bg-white">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa7EKlI4BSRTqmIL8jNO8wLydGeQ9icxMO3w&s" 
+                             alt="Pouring Cha" class="w-full h-auto grayscale-[20%] contrast-125">
+                        <div class="text-center font-hand font-bold text-2xl text-rust mt-2 pb-1">Gorom Cha</div>
+                    </div>
+                    <div class="absolute left-0 bottom-0 w-3/5 border-4 border-taxi shadow-[5px_5px_0px_#212121] transform -rotate-6 z-20">
+                        <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?q=80&w=500&auto=format&fit=crop" 
+                             alt="Samosa" class="w-full h-auto contrast-125 saturate-150">
+                        <div class="bg-dark text-taxi font-mono text-center py-1 font-bold text-sm">NONTA SNACKS</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="marquee-strip">
+            <div class="marquee-content">
+                <span class="mx-6">+++ GOROM CHA +++</span>
+                <span class="mx-6 text-rust">+++ FRESH KACHORI +++</span>
+                <span class="mx-6">+++ NO CREDIT TODAY +++</span>
+                <span class="mx-6 text-tripol">+++ ADDA ZONE +++</span>
+                <span class="mx-6">+++ GOROM CHA +++</span>
+                <span class="mx-6 text-rust">+++ FRESH KACHORI +++</span>
+                <span class="mx-6">+++ NO CREDIT TODAY +++</span>
+                <span class="mx-6 text-tripol">+++ ADDA ZONE +++</span>
+                <span class="mx-6">+++ GOROM CHA +++</span>
+                <span class="mx-6 text-rust">+++ FRESH KACHORI +++</span>
+                <span class="mx-6">+++ NO CREDIT TODAY +++</span>
+                <span class="mx-6 text-tripol">+++ ADDA ZONE +++</span>
+                <span class="mx-6">+++ GOROM CHA +++</span>
+                <span class="mx-6 text-rust">+++ FRESH KACHORI +++</span>
+                <span class="mx-6">+++ NO CREDIT TODAY +++</span>
+                <span class="mx-6 text-tripol">+++ ADDA ZONE +++</span>
+            </div>
+        </div>
+
+        <section id="menu" class="py-20 md:py-32 relative z-10 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]">
+            <div class="max-w-5xl mx-auto px-4 md:px-8">
+                
+                <div class="text-center mb-10 reveal-up">
+                    <h2 class="hand-painted-text text-5xl md:text-6xl mb-2 text-taxi">MENU BOARD</h2>
+                    <p class="font-mono font-bold text-dark bg-white inline-block px-2 border-2 border-dark transform rotate-1">FIXED RATE. NO BARGAIN.</p>
+                </div>
+
+                <div class="tin-sign p-6 md:p-12 reveal-up delay-100">
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16">
+                        
+                        <div>
+                            <div class="mb-10">
+                                <h3 class="menu-category-title text-3xl">:: GOROM CHA ::</h3>
+                                <ul class="space-y-4">
+                                    <li>
+                                        <div class="menu-item">
+                                            <span class="menu-item-name">Special Masala Bhar</span>
+                                            <div class="menu-item-dots"></div>
+                                            <span class="menu-item-price">₹10</span>
+                                        </div>
+                                        <span class="menu-desc">Kadak cha with ada & elaichi</span>
+                                    </li>
+                                    <li>
+                                        <div class="menu-item">
+                                            <span class="menu-item-name">Kesar Malai Cha</span>
+                                            <div class="menu-item-dots"></div>
+                                            <span class="menu-item-price">₹25</span>
+                                        </div>
+                                        <span class="menu-desc">With thick malai layer</span>
+                                    </li>
+                                    <li>
+                                        <div class="menu-item">
+                                            <span class="menu-item-name">Lebu Cha (Lemon)</span>
+                                            <div class="menu-item-dots"></div>
+                                            <span class="menu-item-price">₹8</span>
+                                        </div>
+                                        <span class="menu-desc">Black tea, bit noon, jaljeera</span>
+                                    </li>
+                                    <li>
+                                        <div class="menu-item">
+                                            <span class="menu-item-name">Thanda Lassi</span>
+                                            <div class="menu-item-dots"></div>
+                                            <span class="menu-item-price">₹35</span>
+                                        </div>
+                                        <span class="menu-desc">Sweet, thick, served in matir var</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div>
+                                <h3 class="menu-category-title text-3xl">:: MISHTI ::</h3>
+                                <ul class="space-y-4">
+                                    <li>
+                                        <div class="menu-item">
+                                            <span class="menu-item-name">Gorom Gulab Jamun</span>
+                                            <div class="menu-item-dots"></div>
+                                            <span class="menu-item-price">₹12/pc</span>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="menu-item">
+                                            <span class="menu-item-name">Motichoor Laddu</span>
+                                            <div class="menu-item-dots"></div>
+                                            <span class="menu-item-price">₹10/pc</span>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="menu-item">
+                                            <span class="menu-item-name">Bengali Gaza</span>
+                                            <div class="menu-item-dots"></div>
+                                            <span class="menu-item-price">₹8/pc</span>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col">
+                            <div class="mb-auto">
+                                <h3 class="menu-category-title text-3xl">:: NONTA (SAVORY) ::</h3>
+                                <ul class="space-y-4">
+                                    <li>
+                                        <div class="menu-item">
+                                            <span class="menu-item-name">Khasta Kachori</span>
+                                            <div class="menu-item-dots"></div>
+                                            <span class="menu-item-price">₹8/pc</span>
+                                        </div>
+                                        <span class="menu-desc">Flaky, stuffed with dal</span>
+                                    </li>
+                                    <li>
+                                        <div class="menu-item">
+                                            <span class="menu-item-name">Singara (Samosa) Chat</span>
+                                            <div class="menu-item-dots"></div>
+                                            <span class="menu-item-price">₹15</span>
+                                        </div>
+                                        <span class="menu-desc">Smashed with tok-jhal chutney</span>
+                                    </li>
+                                    <li>
+                                        <div class="menu-item">
+                                            <span class="menu-item-name">Crunchy Nimki</span>
+                                            <div class="menu-item-dots"></div>
+                                            <span class="menu-item-price">₹10/plt</span>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="menu-item">
+                                            <span class="menu-item-name">Dahi Bada</span>
+                                            <div class="menu-item-dots"></div>
+                                            <span class="menu-item-price">₹35</span>
+                                        </div>
+                                        <span class="menu-desc">Spiced yogurt and sev topping</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="mt-12 self-center md:self-end transform rotate-6 border-4 border-dark p-2 bg-white max-w-[250px]">
+                                <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df?q=80&w=400&auto=format&fit=crop" alt="Shop Vibe" class="w-full h-auto filter grayscale sepia-[0.3]">
+                                <p class="font-hand font-bold text-center mt-1 text-xl text-rust">Ajay Da in action</p>
+                            </div>
+                        </div>
+
+                    </div>
+                    
+                    <div class="text-center mt-8 font-mono text-sm font-bold border-t-2 border-dark/20 pt-4">
+                        * NO CREDIT (BAKI NEI) * PLEASE DO NOT SMOKE INSIDE *
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="story" class="py-20 bg-dark relative z-10 border-y-8 border-taxi">
+            <div class="max-w-5xl mx-auto px-4 md:px-8">
+                <div class="newspaper-tear reveal-up transform -rotate-1">
+                    
+                    <div class="border-b-4 border-double border-dark pb-4 mb-6 flex justify-between items-end">
+                        <h2 class="font-sign text-4xl md:text-5xl text-dark">THE PARA'S PULSE</h2>
+                        <span class="font-mono font-bold hidden md:block">ESTD 1998</span>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div>
+                            <p class="font-mono text-dark font-bold mb-4 first-letter:text-5xl first-letter:font-sign first-letter:float-left first-letter:mr-2 first-letter:text-rust">
+                                What started as a small aluminum kettle on a wooden cart has become the heartbeat of our neighborhood.
+                            </p>
+                            <p class="font-mono text-sm leading-relaxed mb-4 text-dark/80">
+                                Ajay Da doesn't just make tea; he remembers exactly how much sugar you like, asks about your college exams, and always gives an extra piece of broken Nimki with your cha. The recipe is a secret family blend, pounded fresh every morning while the city sleeps.
+                            </p>
+                            <div class="bg-gray-200 p-4 border-l-4 border-rust font-hand text-2xl font-bold transform rotate-1 mb-4">
+                                "Cha chara Bangalir jibon britha." <br>
+                                <span class="text-sm font-mono text-dark uppercase">(Life is empty without tea)</span>
+                            </div>
+                        </div>
+                        
+                        <div class="flex flex-col items-center justify-center border-l-2 border-dashed border-dark/30 pl-0 md:pl-8">
+                            <div class="text-center">
+                                <span class="block font-sign text-6xl text-rust mb-2">25+</span>
+                                <span class="font-mono font-bold bg-dark text-white px-2 py-1">YEARS OF BOILING</span>
+                            </div>
+                            <div class="w-full h-px bg-dark/30 my-6"></div>
+                            <div class="text-center">
+                                <span class="block font-sign text-6xl text-rust mb-2">1000+</span>
+                                <span class="font-mono font-bold bg-dark text-white px-2 py-1">CUPS EVERY DAY</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="visit" class="rolling-shutter pt-16 pb-24 md:pb-12 text-white">
+        <div class="max-w-7xl mx-auto px-6 md:px-8 relative z-10 bg-dark/80 p-8 border-4 border-taxi/50 backdrop-blur-sm shadow-[10px_10px_0px_rgba(0,0,0,0.5)]">
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
+                <div class="reveal-up">
+                    <h3 class="font-sign text-4xl text-taxi mb-2 text-shadow-sm">AJAY DA'S</h3>
+                    <p class="font-mono text-sm text-gray-300">Authentic Kolkata Tapri.</p>
+                </div>
+                
+                <div class="reveal-up delay-100">
+                    <h4 class="font-mono font-bold text-taxi mb-4 border-b-2 border-dashed border-taxi/30 pb-1">THIKANA (ADDRESS)</h4>
+                    <ul class="space-y-3 font-mono text-sm text-gray-300">
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="map-pin" class="w-4 h-4 text-rust shrink-0 mt-0.5"></i>
+                            <a href="https://maps.app.goo.gl/Z8oiidbMDcaz5Dr59" target="_blank" rel="noopener noreferrer" class="hover:text-rust transition-colors hover:underline">
+                                <span>Near NSHM Knowledge Campus,<br>South Kolkata, WB 700053</span>
+                            </a>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i data-lucide="phone" class="w-4 h-4 text-rust shrink-0"></i>
+                            <span class="font-bold text-white">+91 98765 43210</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="reveal-up delay-200">
+                    <h4 class="font-mono font-bold text-taxi mb-4 border-b-2 border-dashed border-taxi/30 pb-1">SHOMOY (HOURS)</h4>
+                    <ul class="space-y-2 font-mono text-sm text-gray-300">
+                        <li class="flex justify-between">
+                            <span>MON - SAT:</span>
+                            <span class="text-white">9 AM - 10 PM</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>SUNDAY:</span>
+                            <span class="text-rust font-bold">9 AM - 11 PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="mt-8 pt-6 border-t-2 border-dashed border-gray-600 flex flex-col md:flex-row justify-between items-center gap-4 font-mono text-xs text-gray-400">
+                <p>&copy; 2026 Ajay Da's Dokan.</p>
+                <div class="flex gap-4">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- External Script Link -->
+    <script src="scripts.js"></script>
+</body>
+</html>
