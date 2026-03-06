@@ -1,0 +1,164 @@
+:root { --reveal-easing: cubic-bezier(0.77, 0, 0.175, 1); }
+
+body {
+    background-color: theme('colors.wall');
+    color: theme('colors.dark');
+    overflow-x: hidden;
+    background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100' height='100' filter='url(%23noise)' opacity='0.08'/%3E%3C/svg%3E");
+}
+
+.tarpaulin-roof {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 40px;
+    background: theme('colors.tripol');
+    z-index: 100;
+    box-shadow: 0 10px 15px rgba(0,0,0,0.3);
+    background-image: repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(0,0,0,0.1) 10px, rgba(0,0,0,0.1) 20px);
+    clip-path: polygon(0% 0%, 100% 0%, 100% 80%, 95% 100%, 90% 80%, 85% 100%, 80% 80%, 75% 100%, 70% 80%, 65% 100%, 60% 80%, 55% 100%, 50% 80%, 45% 100%, 40% 80%, 35% 100%, 30% 80%, 25% 100%, 20% 80%, 15% 100%, 10% 80%, 5% 100%, 0% 80%);
+}
+
+.hanging-bulb {
+    position: absolute;
+    top: -20px;
+    left: 20%;
+    width: 3px;
+    height: 150px;
+    background: #333;
+    transform-origin: top;
+    animation: swing 4s ease-in-out infinite alternate;
+    z-index: 90;
+}
+.hanging-bulb::after {
+    content: '';
+    position: absolute;
+    bottom: -30px;
+    left: -13.5px;
+    width: 30px;
+    height: 30px;
+    background: #FFE082;
+    border-radius: 50%;
+    box-shadow: 0 0 40px 15px rgba(255, 193, 7, 0.6), inset 0 0 10px rgba(255,255,255,0.8);
+    border: 1px solid rgba(255,255,255,0.3);
+}
+@keyframes swing {
+    0% { transform: rotate(5deg); }
+    100% { transform: rotate(-5deg); }
+}
+
+.hand-painted-text {
+    color: theme('colors.rust');
+    text-shadow: 3px 3px 0px theme('colors.dark'), 6px 6px 0px rgba(0,0,0,0.2);
+    font-family: 'Rozha One', serif;
+}
+
+.tin-sign {
+    background-color: theme('colors.taxi');
+    border: 8px solid theme('colors.rust');
+    border-radius: 4px;
+    box-shadow: inset 0 0 30px rgba(0,0,0,0.3), 5px 10px 15px rgba(0,0,0,0.2);
+    position: relative;
+    background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.5' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100' height='100' filter='url(%23noise)' opacity='0.1'/%3E%3C/svg%3E");
+}
+.tin-sign::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 10% 10%, rgba(141, 110, 99, 0.4) 0%, transparent 20%),
+                radial-gradient(circle at 90% 80%, rgba(141, 110, 99, 0.6) 0%, transparent 15%);
+    pointer-events: none;
+}
+.menu-category-title {
+    font-family: 'Rozha One', serif;
+    color: theme('colors.dark');
+    text-align: center;
+    border-bottom: 3px double theme('colors.rust');
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.menu-item { display: flex; align-items: flex-end; width: 100%; margin-bottom: 0.25rem; }
+.menu-item-name { font-family: 'Rozha One', serif; font-size: 1.25rem; color: theme('colors.dark'); font-weight: bold; }
+.menu-item-dots { flex-grow: 1; border-bottom: 2px dotted rgba(0, 0, 0, 0.4); margin: 0 8px; position: relative; top: -6px; }
+.menu-item-price { font-family: 'Rozha One', serif; font-size: 1.5rem; color: theme('colors.rust'); font-weight: bold; }
+.menu-desc { display: block; font-family: 'Space Mono', monospace; font-size: 0.8rem; color: rgba(0, 0, 0, 0.7); text-transform: uppercase; }
+
+.newspaper-tear {
+    background: #fff;
+    padding: 2rem;
+    position: relative;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+    filter: drop-shadow(0 10px 15px rgba(0,0,0,0.1));
+    background-image: repeating-linear-gradient(0deg, transparent, transparent 24px, rgba(0,0,0,0.05) 24px, rgba(0,0,0,0.05) 25px);
+}
+.newspaper-tear::before {
+    content: "";
+    position: absolute;
+    top: -10px; left: 0; width: 100%; height: 10px;
+    background: inherit;
+    clip-path: polygon(0% 100%, 5% 0%, 10% 100%, 15% 0%, 20% 100%, 25% 0%, 30% 100%, 35% 0%, 40% 100%, 45% 0%, 50% 100%, 55% 0%, 60% 100%, 65% 0%, 70% 100%, 75% 0%, 80% 100%, 85% 0%, 90% 100%, 95% 0%, 100% 100%);
+}
+.newspaper-tear::after {
+    content: "";
+    position: absolute;
+    bottom: -10px; left: 0; width: 100%; height: 10px;
+    background: inherit;
+    clip-path: polygon(0% 0%, 5% 100%, 10% 0%, 15% 100%, 20% 0%, 25% 100%, 30% 0%, 35% 100%, 40% 0%, 45% 100%, 50% 0%, 55% 100%, 60% 0%, 65% 100%, 70% 0%, 75% 100%, 80% 0%, 85% 100%, 90% 0%, 95% 100%, 100% 0%);
+}
+
+.rolling-shutter {
+    background: theme('colors.kettle');
+    background-image: repeating-linear-gradient(
+        to bottom,
+        rgba(0,0,0,0.1),
+        rgba(0,0,0,0.1) 2px,
+        transparent 2px,
+        transparent 20px,
+        rgba(0,0,0,0.2) 20px,
+        rgba(0,0,0,0.2) 22px
+    );
+    border-top: 15px solid theme('colors.dark');
+    box-shadow: inset 0 20px 20px rgba(0,0,0,0.5);
+}
+
+.marquee-strip {
+    background-color: theme('colors.taxi');
+    color: theme('colors.dark');
+    font-family: 'Space Mono', monospace;
+    font-weight: bold;
+    font-size: 1.25rem;
+    padding: 0.75rem 0;
+    overflow: hidden;
+    white-space: nowrap;
+    border-top: 4px solid theme('colors.dark');
+    border-bottom: 4px solid theme('colors.dark');
+    display: flex;
+    align-items: center;
+    transform: rotate(-1deg) scale(1.02);
+    position: relative;
+    z-index: 20;
+    margin-top: -20px;
+}
+.marquee-content {
+    display: inline-block;
+    animation: scroll-left 15s linear infinite;
+}
+@keyframes scroll-left {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+.reveal-up { opacity: 0; transform: translateY(30px); transition: all 0.8s var(--reveal-easing); }
+.reveal-up.active { opacity: 1; transform: translateY(0); }
+.delay-100 { transition-delay: 100ms; }
+.delay-200 { transition-delay: 200ms; }
+
+.tapri-nav-btn {
+    background: theme('colors.wall');
+    border: 2px solid theme('colors.dark');
+    box-shadow: 2px 2px 0px theme('colors.dark');
+    transition: all 0.1s;
+}
+.tapri-nav-btn:active {
+    transform: translate(2px, 2px);
+    box-shadow: 0px 0px 0px theme('colors.dark');
+}
